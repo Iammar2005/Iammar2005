@@ -8,8 +8,8 @@ I’m looking for **part-time IT work in Skåne or Greater Copenhagen** alongsid
 
 | Project | What to explore |
 | --- | --- |
+| [SimpleSave](https://github.com/Iammar2005/SimpleSave#readme) | A team budgeting app. I worked on the transaction and settings screens and added merchant-based category suggestions using Flask and PostgreSQL. |
 | [Travel Country Guide](https://github.com/Iammar2005/TravelCountryGuide#readme) | Search country data with React and REST Countries. The README links to the search and saved-list branches. |
-| [Weather Dashboard](https://github.com/Iammar2005/komplettering-modul-2#readme) | Look up current conditions by city or location and keep the last five searches in the browser. |
 | [Testing with Jest](https://github.com/Iammar2005/testing-with-jest#readme) | Explore how JavaScript stack operations change state and how to run the test suite. |
 
 ## Tools I use
